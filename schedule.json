@@ -68,6 +68,12 @@
    "notional": 500284829
   },
   {
+   "bar": 163,
+   "side": "buy",
+   "symbol": "TSLAX",
+   "notional": 499986907
+  },
+  {
    "bar": 340,
    "side": "sell",
    "symbol": "NVDAX"
@@ -76,7 +82,7 @@
    "bar": 356,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 502566084
+   "notional": 502877901
   },
   {
    "bar": 366,
@@ -87,7 +93,7 @@
    "bar": 380,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 509705940
+   "notional": 510100167
   },
   {
    "bar": 460,
@@ -95,10 +101,15 @@
    "symbol": "NVDAX"
   },
   {
+   "bar": 483,
+   "side": "sell",
+   "symbol": "TSLAX"
+  },
+  {
    "bar": 507,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 514902084
+   "notional": 517702484
   },
   {
    "bar": 516,
@@ -106,10 +117,16 @@
    "symbol": "NVDAX"
   },
   {
+   "bar": 553,
+   "side": "buy",
+   "symbol": "TSLAX",
+   "notional": 517916914
+  },
+  {
    "bar": 580,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 515117076
+   "notional": 517597347
   },
   {
    "bar": 605,
@@ -117,32 +134,37 @@
    "symbol": "NVDAX"
   },
   {
+   "bar": 627,
+   "side": "sell",
+   "symbol": "TSLAX"
+  },
+  {
    "bar": 628,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 516684720
+   "notional": 519681691
   },
   {
    "bar": 631,
-   "side": "sell",
-   "symbol": "NVDAX"
-  },
-  {
-   "bar": 633,
    "side": "buy",
    "symbol": "TSLAX",
-   "notional": 517486083
+   "notional": 519681692
   },
   {
-   "bar": 635,
+   "bar": 632,
    "side": "sell",
-   "symbol": "TSLAX"
+   "symbol": "NVDAX"
   },
   {
    "bar": 641,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 518179546
+   "notional": 520930745
+  },
+  {
+   "bar": 645,
+   "side": "sell",
+   "symbol": "TSLAX"
   },
   {
    "bar": 649,
@@ -150,10 +172,21 @@
    "symbol": "NVDAX"
   },
   {
+   "bar": 651,
+   "side": "buy",
+   "symbol": "TSLAX",
+   "notional": 524692725
+  },
+  {
    "bar": 653,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 520442529
+   "notional": 524692725
+  },
+  {
+   "bar": 655,
+   "side": "sell",
+   "symbol": "TSLAX"
   },
   {
    "bar": 658,
@@ -164,7 +197,13 @@
    "bar": 663,
    "side": "buy",
    "symbol": "TSLAX",
-   "notional": 523256873
+   "notional": 528171217
+  },
+  {
+   "bar": 674,
+   "side": "buy",
+   "symbol": "NVDAX",
+   "notional": 528171217
   },
   {
    "bar": 680,
@@ -172,10 +211,10 @@
    "symbol": "TSLAX"
   },
   {
-   "bar": 682,
+   "bar": 681,
    "side": "buy",
-   "symbol": "NVDAX",
-   "notional": 524919074
+   "symbol": "QQQX",
+   "notional": 529615207
   },
   {
    "bar": 705,
@@ -183,10 +222,10 @@
    "symbol": "NVDAX"
   },
   {
-   "bar": 706,
+   "bar": 707,
    "side": "buy",
    "symbol": "TSLAX",
-   "notional": 527314799
+   "notional": 533512172
   },
   {
    "bar": 751,
@@ -197,7 +236,7 @@
    "bar": 757,
    "side": "buy",
    "symbol": "TSLAX",
-   "notional": 529841801
+   "notional": 536382687
   },
   {
    "bar": 784,
@@ -208,7 +247,7 @@
    "bar": 813,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 530636026
+   "notional": 537509810
   },
   {
    "bar": 831,
@@ -219,18 +258,23 @@
    "bar": 881,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 530979398
+   "notional": 537976668
+  },
+  {
+   "bar": 920,
+   "side": "sell",
+   "symbol": "QQQX"
+  },
+  {
+   "bar": 947,
+   "side": "buy",
+   "symbol": "TSLAX",
+   "notional": 538423402
   },
   {
    "bar": 992,
    "side": "sell",
    "symbol": "NVDAX"
-  },
-  {
-   "bar": 997,
-   "side": "buy",
-   "symbol": "TSLAX",
-   "notional": 533106201
   },
   {
    "bar": 1008,
@@ -241,7 +285,7 @@
    "bar": 1039,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 533891845
+   "notional": 541615991
   },
   {
    "bar": 1060,
@@ -252,7 +296,7 @@
    "bar": 1127,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 534871736
+   "notional": 542604695
   },
   {
    "bar": 1171,
@@ -263,7 +307,7 @@
    "bar": 1185,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 536127004
+   "notional": 543872641
   },
   {
    "bar": 1265,
@@ -274,7 +318,7 @@
    "bar": 1294,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 536618918
+   "notional": 544366259
   },
   {
    "bar": 1329,
@@ -285,10 +329,10 @@
    "bar": 1396,
    "side": "buy",
    "symbol": "NVDAX",
-   "notional": 536625003
+   "notional": 544367036
   }
  ],
- "dev_pnl_usd": 74.205617,
- "dev_trades": 43,
- "dev_max_dd": 0.0022169650864139255
+ "dev_pnl_usd": 89.691713,
+ "dev_trades": 51,
+ "dev_max_dd": 0.00312649163076753
 }
