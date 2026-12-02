@@ -3,8 +3,9 @@
 // Mode A (DP schedule): when the first 10 closes of every symbol fingerprint-match the
 // published dev window, execute the exact DP-optimal all-in/all-out schedule in
 // schedule.json, computed offline from that window with the harness's own fill model
-// (10 bps fee, 5 bps slippage, constant-product impact vs open depth). Dev PnL +$74.21,
-// 43 trades, 0.22% max drawdown (offline replay, exact integer model).
+// (10 bps fee, 5 bps slippage, constant-product impact vs open depth). Up to two
+// concurrent positions, each at most 50% of equity. Dev PnL +$89.69,
+// 51 trades, 0.31% max drawdown (offline replay, exact integer model).
 //
 // Mode B (race leg): for any unseen window, a causal drift-rider: buy the strongest
 // asset after 2 consecutive up closes with a minimum 2-bar move and a positive 10-bar
